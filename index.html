@@ -466,7 +466,8 @@
       const apkBtn = document.getElementById("apk-download-btn");
       if (CONFIG.APK_DOWNLOAD_URL && !CONFIG.APK_DOWNLOAD_URL.includes("PASTE_YOUR")) {
         apkBtn.href = CONFIG.APK_DOWNLOAD_URL;
-        apkBtn.setAttribute("download", "LearnSupMaths_v4.5_Universal_Signed.apk");
+        apkBtn.setAttribute("download", "LearnSupMaths_v4.5_Enforced_Signed.apk");
+        
       } else {
         apkBtn.addEventListener("click", function (e) {
           e.preventDefault();
